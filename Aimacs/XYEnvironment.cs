@@ -1,6 +1,4 @@
-﻿using System.Diagnostics.CodeAnalysis;
-using System.Runtime.InteropServices;
-
+﻿// XYEnvironment.cs 11-25-2026 gordon zuehlke
 namespace Aimacs;
 
 public static class XYEnv 

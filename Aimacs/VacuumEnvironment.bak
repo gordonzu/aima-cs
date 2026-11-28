@@ -1,0 +1,38 @@
+/*namespace Aimacs;
+
+public static class VacuumEnv 
+{
+    public enum LocationState : byte { Clean = 0, Dirty = 1 }
+
+    public class VacuumEnvironment()
+    {
+        public LocationState Loc1 { get; set; } 
+        public LocationState Loc2 { get; set; }
+
+        VacuumEnvironment(LocationState loc1, LocationState loc2) : this()
+        {
+            Loc1 = loc1;
+            Loc2 = loc2;
+        }
+    }
+
+    public struct ModelBasedReflexVacuumAgent
+    {
+
+    }
+
+    public static LocationState GetLocationState(VacuumEnvironment env, int loc) 
+    {
+        return LocationState.Dirty;
+    }
+
+
+
+
+*/
+} // VacuumEnv
+
+
+
+
+
